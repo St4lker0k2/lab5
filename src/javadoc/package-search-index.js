@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"CLI"},{"l":"CLI.Commands"},{"l":"StoredData"}];updateSearchResults();

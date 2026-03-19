@@ -1,0 +1,64 @@
+info
+help
+show
+add element1
+1 2
+1231
+EASY
+name1 80
+remove 1
+update 4 mamamam
+3123 12321
+131231
+INSANE
+testname1 31231
+add element1
+1 2
+1231
+EASY
+name1 80
+remove 1
+update 4 mamamam
+3123 12321
+131231
+INSANE
+testname1 31231
+add element1
+1 2
+1231
+EASY
+name1 80
+remove 1
+update 4 mamamam
+3123 12321
+131231
+INSANE
+testname1 31231
+add element1
+1 2
+1231
+EASY
+name1 80
+remove 1
+update 4 mamamam
+3123 12321
+131231
+INSANE
+testname1 31231
+add element1
+1 2
+1231
+EASY
+name1 80
+remove 1
+update 4 mamamam
+3123 12321
+131231
+INSANE
+testname1 31231
+execute_script s.txt
+execute_script s.txt
+execute_script s.txt
+execute_script s.txtexecute_script s.txt
+execute_script s.txt
+execute_script s.txt
